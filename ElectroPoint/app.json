@@ -1,7 +1,8 @@
+
 {
   "expo": {
     "name": "ElectroPoint",
-    "slug": "ElectroPoint",
+    "slug": "electropoint",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -46,8 +47,9 @@
         }
       },
       "eas": {
-        "projectId": "5653c1c6-9e50-4794-a829-35670a83e2c1"
+        "projectId": "10eaa1d0-11ab-44ae-911f-20beb0d4b16c"
       }
     }
   }
 }
+
