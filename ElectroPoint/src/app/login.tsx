@@ -50,7 +50,7 @@ export default function LoginScreen() {
 
 const styles = StyleSheet.create({
   page: { flex: 1, backgroundColor: Colors.background },
-  content: { flexGrow: 1, paddingHorizontal: 24, paddingTop: 70, paddingBottom: 36 },
+  content: { flexGrow: 1, paddingHorizontal: 24, paddingTop: 70, paddingBottom: 100 },
   logoRow: { flexDirection: 'row', alignItems: 'center', marginBottom: 34 },
   logo: { width: 48, height: 48, borderRadius: 14, backgroundColor: Colors.primary, alignItems: 'center', justifyContent: 'center' },
   brand: { color: Colors.primary, fontWeight: '900', fontSize: 22, letterSpacing: 3, marginLeft: 10 },
