@@ -1,4 +1,3 @@
-
 {
   "expo": {
     "name": "ElectroPoint",
@@ -49,7 +48,12 @@
       "eas": {
         "projectId": "10eaa1d0-11ab-44ae-911f-20beb0d4b16c"
       }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/10eaa1d0-11ab-44ae-911f-20beb0d4b16c"
     }
   }
 }
-
