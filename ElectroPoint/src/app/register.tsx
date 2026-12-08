@@ -56,7 +56,7 @@ export default function RegisterScreen() {
 }
 
 const styles = StyleSheet.create({
-  page: { flex: 1, backgroundColor: Colors.background }, content: { padding: 24, paddingTop: 50, paddingBottom: 40 },
+  page: { flex: 1, backgroundColor: Colors.background }, content: { padding: 24, paddingTop: 50, paddingBottom: 100 },
   back: { width: 42, height: 42, borderRadius: 12, backgroundColor: '#fff', alignItems: 'center', justifyContent: 'center', marginBottom: 22 },
   title: { color: Colors.text, fontSize: 28, fontWeight: '800' }, subtitle: { color: Colors.muted, marginTop: 6, marginBottom: 24 },
   field: { marginBottom: 14 }, label: { color: Colors.text, fontSize: 13, fontWeight: '700', marginBottom: 7 },
